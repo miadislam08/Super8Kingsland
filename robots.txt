@@ -1,5 +1,6 @@
 User-agent: *
 Allow: /
 Disallow: /preview.html
+Disallow: /preview-crew-stays.html
 
 Sitemap: https://super8kingsland.com/sitemap.xml
