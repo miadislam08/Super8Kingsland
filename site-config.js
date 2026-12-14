@@ -8,7 +8,7 @@ window.SITE = {
   reviewsUrl:  "https://www.wyndhamhotels.com/super-8/kingsland-georgia/super-8-kingsland-naval-base/overview#review-rating-section",
   googleReviewsUrl: "https://www.google.com/travel/hotels/entity/ChoIm8a_sMfg7NGlARoNL2cvMTFjbjJqOHJqMRAB/reviews?utm_source=htls&ts=CAEaIAoCGgASGhIUCgcI6g8QCxgeEgcI6g8QDBgBGAEyAhAAKgkKBToDVVNEGgA",       // your Google Business "read reviews" link
   facebookUrl: "",            // e.g. "https://www.facebook.com/yourpage"
-  email:       "dhruv@super8kingsland.com",
+  email:       "guests@super8kingsland.com",
   phone:       "+19125769659",
   phoneLabel:  "+1 (912) 576-9659",
 
