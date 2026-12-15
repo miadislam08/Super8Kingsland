@@ -483,3 +483,10 @@ form .btn{justify-self:start}
   .ct-acts .btn{width:100%}
   .crew-flag{font-size:15px;white-space:normal;text-align:left}
 }
+
+/* ---------- Promo banner (top of homepage) ---------- */
+.promo-hero{background:#0E4A26;line-height:0;padding:0}
+.promo-hero a{display:block;max-width:1920px;margin:0 auto}
+.promo-hero img{display:block;width:100%;height:auto}
+.promo-hero + .hero{padding-top:64px}
+@media (max-width:860px){.promo-hero + .hero{padding-top:44px}}
